@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T16:59:49.407556+00:00",
-  "run_id": "20270101T165919Z",
+  "updated_at": "2027-01-01T22:34:59.770823+00:00",
+  "run_id": "20270101T223433Z",
   "total_runs": 1,
   "sources": {
     "channels": [
@@ -11,12 +11,12 @@
     ],
     "urls": 1
   },
-  "seen": 477,
-  "valid": 120,
+  "seen": 432,
+  "valid": 115,
   "passed": 0,
   "published": 0,
   "fast": 0,
   "kept_previous": false,
-  "duration_s": 29,
-  "summary": "0/120 published"
+  "duration_s": 25,
+  "summary": "0/115 published"
 }
